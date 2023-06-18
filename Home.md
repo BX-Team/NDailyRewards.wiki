@@ -3,8 +3,12 @@
   <p>Welcome to the plugin documentation for NDailyRewards! Please click through to the topic you'd like to read about.</p>
 </div>
 
-## Documentation
+## Guides
+* 📄 [[Config Files]]
+* 🖥️ [[Commands]]
 
+## Documentation
+* ✍️ [[Placeholders]]
 
 ## Links
 * 💻 [GitHub](https://github.com/BX-Team/NDailyRewards)
