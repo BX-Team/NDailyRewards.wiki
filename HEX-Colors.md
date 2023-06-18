@@ -1,5 +1,7 @@
 Since of NDailyRewards 2.0 release, the plugin has support for HEX colors. Here is a detailed description of how to use it in the `config.yml` and `messages.yml`
 
+**⚠ NOTE: To use this feature, the server version must be 1.16+, as support for HEX colors was added in version 1.16**
+
 ## Using HEX colors
 Plugin uses default HEX format. For example - `#1e2257`. You can use [this](https://colorpicker.me) website to pick HEX colors.
 
