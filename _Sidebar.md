@@ -2,6 +2,7 @@
 * 📄 [[Config Files]]
 
 ## Documentation
+* ✍️ [[Placeholders]]
 
 ## Links
 * 💻 [GitHub](https://github.com/BX-Team/NDailyRewards)
