@@ -1,5 +1,6 @@
 ## Guides
 * 📄 [[Config Files]]
+* 🖥️ [[Commands]]
 
 ## Documentation
 * ✍️ [[Placeholders]]
