@@ -5,6 +5,7 @@
 ## Documentation
 * ✍️ [[Placeholders]]
 * 🟩 [[Custom Model Data]]
+* 🌈 [[HEX Colors]]
 
 ## Links
 * 💻 [GitHub](https://github.com/BX-Team/NDailyRewards)
