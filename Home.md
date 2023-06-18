@@ -1,6 +1,6 @@
 <div align="center">
   <h1>NDailyRewards Wiki</h1>
-  <h3>Welcome to the plugin documentation for NDailyRewards! Please click through to the topic you'd like to read about.</h3>
+  <p>Welcome to the plugin documentation for NDailyRewards! Please click through to the topic you'd like to read about.</p>
 </div>
 
 ## Documentation
