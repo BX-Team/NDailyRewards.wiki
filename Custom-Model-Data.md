@@ -3,7 +3,7 @@ If you have NDailyRewards (v1.5+) installed, plugin supports custom model data f
 ## Adding Custom Model Data
 Custom Model Data only can be applied to `gui.days-display.*` config section.
 
-I will show you how to add to `gui.days-display.available` section:
+I will show you how to add custom model data to `gui.days-display.available` section:
 
 ```yaml
 gui:
