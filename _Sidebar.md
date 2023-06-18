@@ -4,6 +4,7 @@
 
 ## Documentation
 * ✍️ [[Placeholders]]
+* 🟩 [[Custom Model Data]]
 
 ## Links
 * 💻 [GitHub](https://github.com/BX-Team/NDailyRewards)
