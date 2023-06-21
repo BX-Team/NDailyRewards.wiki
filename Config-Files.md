@@ -19,6 +19,8 @@ This page contains the configuration structure for NDailyRewards.
 # ╚═╝░░╚══╝╚═════╝░╚═╝░░╚═╝╚═╝╚══════╝░░░╚═╝░░░╚═╝░░╚═╝╚══════╝░░░╚═╝░░░╚═╝░░╚═╝░░╚═╝╚═╝░░╚═╝╚═════╝░╚═════╝░
 
 # Material names: https://minecraft.fandom.com/wiki/Materials#Materials
+# Wiki: https://github.com/BX-Team/NDailyRewards/wiki
+
 # Discord server: https://discord.gg/p7cxhw7E2M
 # Modrinth: https://modrinth.com/plugin/ndailyrewards
 
