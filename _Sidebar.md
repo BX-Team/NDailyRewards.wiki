@@ -6,6 +6,7 @@
 * ✍️ [[Placeholders]]
 * 🟩 [[Custom Model Data]]
 * 🌈 [[HEX Colors]]
+* ⏳ [[Warmup system]]
 
 ## Links
 * 💻 [GitHub](https://github.com/BX-Team/NDailyRewards)
