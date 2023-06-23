@@ -43,6 +43,7 @@ options:
   rewards-cool-down: 86400
   gui-refresh-delay: 5
   unlock-after-midnight: false
+  reward-login-delay: 0
   enable-metrics: true
 rewards:
   '1':
@@ -171,6 +172,13 @@ gui:
         - '%reward-lore%'
         - ''
         - '&c» &7Claim the previous reward to unlock!'
+    warmup:
+      material: 'IRON_BLOCK:0:1'
+      name: '&c[Day #%day%] &7Time-Locked Reward'
+      lore:
+        - '%reward-lore%'
+        - ''
+        - '&c» &7Wait until &e%reward-warmup-remaining% &7to unlock!'
     next:
       material: 'GOLD_BLOCK:0:1'
       name: '&e[Day #%day%] &7Awaiting...'
@@ -190,7 +198,7 @@ gui:
         - '&aThe more days in a row you'
         - '&ajoin the better the reward!'
         - ''
-        - '&cYou must wait: &7%time%'
+        - '&cYou must wait: &7%time-warmup-factored%'
         - '&cbefore claiming your next bonus'
       slots: 0,1,2,3,4,5,6,7,8,9,17,18,19,20,21,22,23,24,25,26
 ```
