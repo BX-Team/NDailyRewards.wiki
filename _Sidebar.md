@@ -7,6 +7,7 @@
 * 🟩 [[Custom Model Data]]
 * 🌈 [[HEX Colors]]
 * ⏳ [[Warmup system]]
+* 🗣 [[Custom Head Textures]]
 
 ## Links
 * 💻 [GitHub](https://github.com/BX-Team/NDailyRewards)
