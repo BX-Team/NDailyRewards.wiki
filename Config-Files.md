@@ -25,7 +25,7 @@ This page contains the configuration structure for NDailyRewards.
 # Modrinth: https://modrinth.com/plugin/ndailyrewards
 
 data:
-  auto-save: 15
+  auto-save: 15 # Specified in minutes
   storage:
     type: SQLite
     username: none
