@@ -203,40 +203,4 @@ gui:
       slots: 0,1,2,3,4,5,6,7,8,9,17,18,19,20,21,22,23,24,25,26
 ```
 
-</details>
-
-<details>
-<summary>messages.yml</summary>
-
-```yaml
-Prefix: '&6[&eNDailyRewards&6] &7'
-Commands:
-  Help:
-    Usage: '&cUsage: &e/ndailyrewards %command% %usage%'
-    Commands:
-    - '&8&m-----------&8&l[ &aNDailyRewards &8&l]&8&m-----------'
-    - ''
-    - '&2» &a/ndailyrewards &7- Open GUI.'
-    - '&2» &a/ndailyrewards help &7- Help page.'
-    - '&2» &a/ndailyrewards reload &7- Reload the plugin.'
-    - '&2» &a/ndailyrewards version &7- Sends current plugin version.'
-    - '&2» &a/ndailyrewards backup &7- Saves your config and database.'
-    - ''
-    - '&8&m--------------------------------------'
-Command:
-  Reload:
-    Exec: '&aConfiguration reloaded!'
-Time:
-  Sec: sec.
-  Min: m.
-  Hour: h.
-  Day: d.
-Error:
-  NoPerm: '&cYou don''t have permissions to do that.'
-  Number: '&cInvalid number: &e%num%'
-  NoPlayer: '&cPlayer not found!'
-  Console: '&cThis command is only for players!'
-
-```
-
 </details
